@@ -31,9 +31,21 @@ SECRET_KEY = "django-insecure-v%m7934a0r(ocw2s(m_q=6px8t22j#j(n6=b1x=_2opfna48)y
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = False
 
-CSRF_TRUSTED_ORIGINS = ["https://*.up.railway.app"]
+CSRF_TRUSTED_ORIGINS = [
+    "https://*.up.railway.app",
+    "https://*.pythonanywhere.com",
+    "https://*.app.github.dev",
+    "http://localhost:8000",
+    "http://127.0.0.1:8000",
+]
 
-ALLOWED_HOSTS = ['.up.railway.app']
+ALLOWED_HOSTS = [
+    '.up.railway.app',
+    '.pythonanywhere.com',
+    '.github.dev',
+    'localhost',
+    '127.0.0.1',
+]
 
 
 # Application definition
